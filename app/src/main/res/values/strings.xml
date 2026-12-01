@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">SmartGas</string>
+    <string name="app_name">SmartGas Hogar</string>
     <string name="appName">SmartGas</string>
     <string name="appTagline">IoT Gas and Fire Safety Monitoring</string>
     <string name="loading">Loading...</string>
